@@ -17,7 +17,7 @@ The file types are implemented in C# and exist in the `FATXTools/FATX/Analyzers/
 
 ## Analyzing the file format
 
-Let's take a closer look at the Magic file type as shown below. We find the identifier which marks the start of the file as "MGIC". We can use this to tell the file carver that we found a valid "Magic" file. Then we also see the size of the file is written afterwards, likely a 32 bit big endian integer "00 00 00 38", and we see that it conveniently also conveniently stores the file name for us as "MyMagicFile.mg". We can also see that there is a end of file marker shown as "ENDF".
+Let's take a closer look at the Magic file type as shown below. We find the identifier which marks the start of the file as "MGIC". We can use this to tell the file carver that we found a valid "Magic" file. Then we also see the size of the file is written afterwards, likely a 32 bit big endian integer "00 00 00 38", and we see that it conveniently also stores the file name for us as "MyMagicFile.mg". We can also see that there is a end of file marker shown as "ENDF".
 
 ![image](https://user-images.githubusercontent.com/12718188/178082991-56bf9000-1ed9-409d-b928-a56a8f0ffd09.png)
 
