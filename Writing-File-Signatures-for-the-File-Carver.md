@@ -74,13 +74,13 @@ class MagicSignature : FileSignature
   {
     byte[] identifier = ReadBytes(4);
 
-    // If the offset is at 0x800, then this should return true.
+    // If the offset is at 0x2000, then this should return true.
     if (Encoding.ASCII.GetString(identifier) == Identifier)
     {
       return true;
     }
 
-    // If the offset is not at 0x800 and the identifier does not match, we must return false.
+    // If the offset is not at 0x2000 and the identifier does not match, we must return false.
     // Returning false prevents the Parse() method from being called and tells the file carver that
     // this file type does not exist at the given offset.
     return false;
